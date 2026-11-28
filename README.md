@@ -1,1 +1,1 @@
-## AI Engineer | Builder
+## AI/Forward Deployed Engineer | Code × Curiosity × AI
